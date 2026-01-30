@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+asyncpg
+pandas
+openpyxl
+httpx
+jsonschema
+structlog
+python-dotenv
+rapidfuzz
